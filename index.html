@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#07080A">
+<title>TopSquash Nijkerk 4 · Members</title>
+<meta name="description" content="Speelschema, uitslagen en stand van TopSquash Nijkerk 4 — SBN Competitie 2026-2027.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="TopSquash Nijkerk 4 · Members">
+<meta property="og:description" content="Programma, uitslagen en poulestand. Dubbel geel en altijd terug.">
+<meta property="og:image" content="https://creative-hotteok-f4092f.netlify.app/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:url" content="https://creative-hotteok-f4092f.netlify.app/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Nijkerk 4">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#07080A; --bg-2:#0C0D10; --panel:#101216; --panel-2:#15181D;
+  --cream:#F1E8D4; --cream-2:#C6BDAA; --mute:#7B776D;
+  --gold:#D8B86A; --gold-2:#A4833A; --gold-3:#F3DFA3;
+  --red:#8E1024; --win:#3B8F68;
+  --hair:rgba(216,184,106,.30); --hair-2:rgba(241,232,212,.07); --hair-3:rgba(241,232,212,.12);
+  --foil:linear-gradient(135deg,#8C6D2B 0%,#E6C879 28%,#F7E7B4 45%,#D9B96A 60%,#8C6D2B 100%);
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;background:var(--bg)}
+body{
+  margin:0;color:var(--cream);background:var(--bg);
+  font-family:"IBM Plex Sans",system-ui,-apple-system,sans-serif;font-size:15px;line-height:1.5;
+  font-variant-numeric:lining-nums tabular-nums;-webkit-font-smoothing:antialiased;
+  background-image:
+    radial-gradient(1100px 600px at 50% -200px, rgba(216,184,106,.12), transparent 62%),
+    radial-gradient(900px 900px at 50% 120%, rgba(142,16,36,.07), transparent 60%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .03 0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+/* booklet frame */
+body::before,body::after{content:"";position:fixed;pointer-events:none;z-index:50;border-radius:2px}
+body::before{inset:10px;border:1px solid var(--hair)}
+body::after{inset:14px;border:1px solid var(--hair-2)}
+@media (max-width:600px){body::before{inset:0 7px;border-top:0;border-bottom:0;border-radius:0}body::after{display:none}}
+.wrap{max-width:620px;margin:0 auto;padding:0 22px 96px}
+.disp{font-family:"Cormorant Garamond",Georgia,serif}
+.foil{background:var(--foil);background-size:200% 200%;-webkit-background-clip:text;background-clip:text;color:transparent}
+.cap{font-size:10px;letter-spacing:.3em;text-transform:uppercase;font-weight:600;color:var(--gold)}
+.orn{display:flex;align-items:center;gap:14px;color:var(--gold);margin:22px 0 0}
+.orn::before,.orn::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--gold-2))}
+.orn::after{background:linear-gradient(90deg,var(--gold-2),transparent)}
+.orn i{font-style:normal;font-size:10px;letter-spacing:.4em;margin-right:-.4em}
+
+/* ---------- motion ---------- */
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes sheen{0%{background-position:0% 50%}100%{background-position:100% 50%}}
+.rise{animation:rise .9s var(--ease) both}
+.rise:nth-child(2){animation-delay:.08s}.rise:nth-child(3){animation-delay:.16s}.rise:nth-child(4){animation-delay:.24s}
+.rise:nth-child(5){animation-delay:.32s}.rise:nth-child(6){animation-delay:.4s}.rise:nth-child(7){animation-delay:.48s}
+section.view{animation:rise .5s var(--ease) both}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* ---------- hero ---------- */
+.hero{padding:38px 0 8px;text-align:center}
+.seal{position:relative;width:210px;height:210px;margin:0 auto 14px}
+.seal .wreath{position:absolute;inset:0;width:100%;height:100%}
+.seal .disc{position:absolute;left:50%;top:50%;width:118px;height:118px;transform:translate(-50%,-52%);border-radius:50%;
+  background:radial-gradient(circle at 38% 30%,#2A2E35,#0B0D10 72%);
+  box-shadow:0 0 0 1px var(--gold-2),0 0 0 4px var(--bg),0 0 0 5px var(--hair),0 26px 60px rgba(0,0,0,.75)}
+.seal .disc svg{position:absolute;inset:9px;width:100px;height:100px}
+.hero .cap{display:block;margin:6px 0 10px}
+h1{margin:0;font-weight:600;font-size:clamp(40px,11.5vw,60px);line-height:.9;letter-spacing:.06em;text-transform:uppercase}
+h1 .foil{animation:sheen 9s linear infinite alternate}
+h1 small{display:block;font-size:.4em;letter-spacing:.42em;font-weight:500;margin-top:12px;color:var(--cream-2);padding-left:.42em}
+.motto{margin:16px 0 0;font-style:italic;font-size:21px;color:var(--cream-2);font-weight:500}
+.est{margin:8px 0 0;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--mute)}
+
+/* ---------- engraved plate ---------- */
+.plate{position:relative;margin-top:24px;padding:24px 22px 20px;border:1px solid var(--hair);border-radius:3px;
+  background:linear-gradient(180deg,#14161B,#0D0F12);box-shadow:inset 0 1px 0 rgba(255,255,255,.05),0 30px 70px rgba(0,0,0,.55)}
+.plate::before,.plate::after,.plate .c1,.plate .c2{content:"";position:absolute;width:14px;height:14px;border:1px solid var(--gold);pointer-events:none}
+.plate::before{left:6px;top:6px;border-right:0;border-bottom:0}
+.plate::after{right:6px;top:6px;border-left:0;border-bottom:0}
+.plate .c1{left:6px;bottom:6px;border-right:0;border-top:0}
+.plate .c2{right:6px;bottom:6px;border-left:0;border-top:0}
+.plate .big{display:flex;align-items:flex-end;gap:18px}
+.plate .pos{display:inline-flex;align-items:flex-start;font-weight:600;font-size:96px;line-height:.78;letter-spacing:-.03em}
+.plate .pos em{font-style:normal;font-size:32px;line-height:1;margin:4px 0 0 4px}
+.plate .lbl{display:flex;flex-direction:column;gap:4px;padding-bottom:4px}
+.plate .lbl .of{font-size:15px;color:var(--cream-2)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);margin-top:20px;padding-top:18px;border-top:1px solid var(--hair-2)}
+.stats div{text-align:center;border-left:1px solid var(--hair-2)}
+.stats div:first-child{border-left:0}
+.stats .k{display:block;font-size:9px;letter-spacing:.26em;text-transform:uppercase;color:var(--mute);font-weight:600}
+.stats .v{font-weight:600;font-size:32px;line-height:1.25;color:var(--cream)}
+.form{display:flex;gap:6px;justify-content:center;margin-top:14px}
+.form i{width:18px;height:18px;border-radius:2px;font-style:normal;font-size:9.5px;font-weight:700;color:#fff;display:grid;place-items:center;background:var(--red)}
+.form i.w{background:var(--win)}
+.form i.u{background:transparent;border:1px dashed var(--mute);color:var(--mute)}
+
+/* ---------- tabs ---------- */
+nav.tabs{position:sticky;top:0;z-index:6;margin:10px -22px 0;padding:10px 22px 0;display:flex;
+  background:rgba(7,8,10,.93);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--hair-2)}
+nav.tabs button{flex:1;font:inherit;font-family:"Cormorant Garamond",Georgia,serif;font-size:16px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;
+  padding:12px 2px 13px;cursor:pointer;border:0;background:transparent;color:var(--mute);position:relative;transition:color .25s}
+nav.tabs button::after{content:"";position:absolute;left:50%;right:50%;bottom:-1px;height:1.5px;background:var(--gold);transition:left .35s var(--ease),right .35s var(--ease)}
+nav.tabs button[aria-selected="true"]{color:var(--cream)}
+nav.tabs button[aria-selected="true"]::after{left:14%;right:14%}
+nav.tabs button:focus-visible{outline:1px solid var(--gold);outline-offset:-4px}
+
+/* ---------- chips ---------- */
+.strip{padding:18px 0 2px}
+.strip .lead{font-size:12.5px;color:var(--mute);margin:0 0 10px;min-height:2.6em}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:2px;margin:0 -2px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1px solid var(--hair-3);background:transparent;color:var(--cream-2);
+  font:inherit;font-size:12.5px;font-weight:500;letter-spacing:.02em;padding:7px 13px;border-radius:999px;cursor:pointer;white-space:nowrap;
+  transition:background .25s,color .25s,border-color .25s,transform .25s var(--ease)}
+.chip:active{transform:scale(.97)}
+.chip[aria-pressed="true"]{background:var(--gold);color:#1A1406;border-color:var(--gold)}
+.chip.out{color:var(--mute);border-style:dashed}
+.chip.guest{border-color:var(--hair)}
+.chip:focus-visible{outline:1px solid var(--gold);outline-offset:2px}
+
+/* ---------- member card ---------- */
+.member{margin-top:16px;border-radius:14px;padding:1px;background:var(--foil);box-shadow:0 26px 60px rgba(0,0,0,.65)}
+.member>div{position:relative;overflow:hidden;border-radius:13px;padding:18px 20px 16px;
+  background:linear-gradient(160deg,#1A1D22,#0C0E11)}
+.member>div::before{content:"";position:absolute;inset:0;opacity:.18;pointer-events:none;
+  background:
+   repeating-radial-gradient(circle at 110% 10%, transparent 0 7px, rgba(216,184,106,.35) 7px 7.6px),
+   repeating-radial-gradient(circle at -10% 110%, transparent 0 9px, rgba(216,184,106,.25) 9px 9.6px)}
+.member>div::after{content:"";position:absolute;left:-40%;top:-60%;width:60%;height:220%;transform:rotate(18deg);pointer-events:none;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.07),transparent)}
+.member .row1{position:relative;display:flex;justify-content:space-between;align-items:flex-start}
+.member .nm{font-weight:600;font-size:31px;line-height:1;letter-spacing:.01em}
+.member .no{font-size:9.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--mute);margin-top:8px}
+.member .chipx{width:40px;height:30px;border-radius:5px;flex:none;margin-top:4px;
+  background:linear-gradient(135deg,#F3DFA3,#B8923F 50%,#F0D58C);box-shadow:inset 0 0 0 1px rgba(0,0,0,.35);position:relative}
+.member .chipx::before{content:"";position:absolute;inset:7px 6px;border:1px solid rgba(0,0,0,.35);border-radius:3px}
+.member .row2{position:relative;display:grid;grid-template-columns:repeat(3,1fr);margin-top:18px;padding-top:14px;border-top:1px solid var(--hair-2)}
+.member .row2 div{border-left:1px solid var(--hair-2);padding-left:12px}
+.member .row2 div:first-child{border-left:0;padding-left:0}
+.member .row2 .k{display:block;font-size:8.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--mute);font-weight:600}
+.member .row2 .v{font-weight:600;font-size:24px;line-height:1.3}
+.member .row3{position:relative;margin-top:14px;font-size:12.5px;color:var(--cream-2)}
+.member .row3 b{color:var(--gold)}
+
+/* ---------- cards ---------- */
+.list{margin-top:16px;display:flex;flex-direction:column;gap:14px}
+.match{position:relative;background:var(--panel);border:1px solid var(--hair-2);border-radius:4px;padding:18px 20px 19px;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.03);transition:opacity .35s,box-shadow .35s,border-color .35s,transform .35s var(--ease)}
+.match.dim{opacity:.26}
+.match.hit{border-color:var(--hair);box-shadow:inset 2px 0 0 var(--gold)}
+.match.next{border-color:var(--hair);background:linear-gradient(180deg,var(--panel-2),var(--panel));box-shadow:0 22px 50px rgba(0,0,0,.5)}
+.match.next::before,.match.next::after{content:"";position:absolute;width:12px;height:12px;border:1px solid var(--gold);pointer-events:none}
+.match.next::before{left:5px;top:5px;border-right:0;border-bottom:0}
+.match.next::after{right:5px;bottom:5px;border-left:0;border-top:0}
+.match.gap{border-color:rgba(142,16,36,.7)}
+.flag{display:inline-block;font-size:9px;letter-spacing:.26em;text-transform:uppercase;font-weight:600;padding:5px 9px 5px 10px;border-radius:2px;margin-bottom:12px;background:var(--gold);color:#1A1406}
+.flag.alarm{background:var(--red);color:#fff}
+.flag .cd{font-weight:500;opacity:.85;margin-left:8px;letter-spacing:.04em;text-transform:none}
+.top{display:flex;align-items:baseline;gap:10px}
+.round{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;font-size:13.5px;color:var(--gold);letter-spacing:.22em;text-transform:uppercase;flex:none}
+.date{font-size:12.5px;font-weight:600;color:var(--cream-2)}
+.venue{margin-left:auto;font-size:8.5px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;padding:4px 8px;border-radius:2px;border:1px solid var(--hair-2)}
+.venue.thuis{color:var(--gold);border-color:var(--hair)}
+.venue.uit{color:var(--mute)}
+.opp{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:27px;line-height:1.05;margin:7px 0 13px;color:var(--cream)}
+.rule{height:1px;background:linear-gradient(90deg,var(--gold-2),rgba(216,184,106,.06));margin:0 0 14px}
+.four{display:grid;grid-template-columns:1fr 1fr;gap:11px 10px}
+.p{display:flex;align-items:center;gap:10px;min-width:0}
+.av{width:30px;height:30px;border-radius:50%;flex:none;display:grid;place-items:center;
+  background:linear-gradient(180deg,#242830,#15181D);color:var(--cream);font-size:10px;font-weight:600;letter-spacing:.04em;box-shadow:inset 0 0 0 1px var(--hair-2);transition:background .3s}
+.p.mark .av{background:var(--foil);color:#1A1406;box-shadow:none}
+.p.guest .av{box-shadow:inset 0 0 0 1px var(--gold-2)}
+.p.open .av{background:transparent;color:#D8445C;border:1px dashed #D8445C;font-size:14px;box-shadow:none}
+.p.open b{color:#E27A8C;font-weight:600}
+.p b{font-weight:500;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--cream)}
+.p b small{color:var(--mute);font-weight:400;font-size:11px;margin-left:4px}
+.four.who{margin-top:14px;padding-top:12px;border-top:1px solid var(--hair-2)}
+.p b small.w{color:var(--win);font-weight:600}.p b small.l{color:#D8445C;font-weight:600}
+.bench{margin:14px 0 0;padding-top:12px;border-top:1px solid var(--hair-2);font-size:12.5px;color:var(--mute)}
+.bench span{color:var(--cream-2)}
+.bench .q{color:var(--mute)}
+
+/* result */
+.score{display:flex;align-items:center;gap:14px;margin-top:2px}
+.badge{width:40px;height:40px;border-radius:3px;flex:none;display:grid;place-items:center;font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;font-size:20px;color:#fff;background:var(--red)}
+.badge.w{background:var(--win)}
+.badge.u{background:transparent;border:1px dashed var(--mute);color:var(--mute);font-size:16px}
+.nums{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;font-size:36px;line-height:1;color:var(--cream)}
+.nums small{font-family:"IBM Plex Sans",system-ui,sans-serif;font-weight:500;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin-left:12px}
+.pending{font-size:14px;font-weight:500;color:var(--mute);letter-spacing:.02em}
+.empty{color:var(--mute);font-size:13.5px;margin:18px 0 0}
+
+/* ---------- stand ---------- */
+h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:30px;line-height:1.1;margin:34px 0 4px;color:var(--cream);text-align:center}
+h2:first-child{margin-top:24px}
+.note{color:var(--mute);font-size:12.5px;margin:0 0 16px;text-align:center}
+table{width:100%;border-collapse:collapse;font-size:13.5px;background:var(--panel);border:1px solid var(--hair-2);border-radius:4px;overflow:hidden}
+th{color:var(--gold);font-size:8.5px;letter-spacing:.24em;text-transform:uppercase;font-weight:600;padding:12px 8px 10px;text-align:left;border-bottom:1px solid var(--hair)}
+td{padding:10px 8px;border-top:1px solid var(--hair-2);color:var(--cream-2)}
+th.n,td.n{text-align:right;white-space:nowrap;padding-left:4px;padding-right:6px}
+tr.me td{background:rgba(216,184,106,.09);color:var(--cream);font-weight:600}
+tr.me td:first-child{box-shadow:inset 2px 0 0 var(--gold)}
+tr.out td{color:var(--mute)}
+.pos-c{color:var(--mute);width:22px}
+@media (max-width:420px){table{font-size:12.5px}td,th{padding-left:6px;padding-right:4px}}
+
+.tally{display:flex;flex-direction:column;gap:13px;margin-top:4px}
+.row{display:grid;grid-template-columns:104px 1fr 80px;align-items:center;gap:10px}
+.row .nm{font-size:14px;font-weight:500;color:var(--cream)}
+.row .nm small{display:block;font-size:11px;color:var(--mute);font-weight:400}
+.bar{height:8px;background:#1A1D22;border-radius:999px;overflow:hidden;display:flex;box-shadow:inset 0 0 0 1px var(--hair-2)}
+.bar i{display:block;height:100%}
+.bar i.done{background:var(--foil)}
+.bar i.plan{background:rgba(216,184,106,.24)}
+.cnt{font-size:11px;color:var(--mute);text-align:right;line-height:1.3}
+.cnt b{color:var(--cream);font-size:14px;font-weight:600}
+.key{display:flex;gap:14px;font-size:11px;color:var(--mute);margin:12px 0 0;justify-content:center}
+.key i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+
+.att{position:relative;margin-top:16px;padding:16px 18px 14px;border:1px solid rgba(216,184,106,.35);border-radius:3px;
+  background:linear-gradient(180deg,rgba(142,16,36,.22),rgba(142,16,36,.08))}
+.att .cap{display:block;color:#E27A8C;margin-bottom:4px}
+.att h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:22px;margin:0 0 6px;color:var(--cream)}
+.att p{margin:0 0 8px;font-size:13.5px;color:var(--cream-2)}
+.att ul{margin:0;padding-left:18px;font-size:13.5px;color:var(--cream-2)}
+.att li{margin-bottom:5px}
+.att b{color:var(--cream)}
+
+ul.pts{list-style:none;padding:0;margin:16px 0 0;display:flex;flex-direction:column;gap:11px}
+ul.pts li{position:relative;padding-left:22px;font-size:13.5px;color:var(--cream-2)}
+ul.pts li::before{content:"";position:absolute;left:0;top:8px;width:7px;height:7px;border-radius:50%;background:var(--foil)}
+ul.pts b{color:var(--cream)}
+footer{margin-top:52px;padding-top:24px;font-size:11.5px;color:var(--mute);text-align:center;line-height:1.7}
+footer a{color:var(--gold);text-decoration:none;border-bottom:1px solid var(--hair)}
+footer .mono{font-family:"Cormorant Garamond",Georgia,serif;font-size:26px;font-weight:600;letter-spacing:.2em;margin:0 0 6px;padding-left:.2em}
+[hidden]{display:none!important}
+
+/* ---------- scroll reveal ---------- */
+.rv{opacity:0;transform:translateY(16px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}}
+
+/* ---------- desktop ---------- */
+@media (min-width:960px){
+  .wrap{max-width:1180px;display:grid;grid-template-columns:400px minmax(0,1fr);gap:72px;padding:0 48px 96px;align-items:start}
+  .hero{position:sticky;top:0;padding-top:64px;height:100vh;height:100dvh;display:flex;flex-direction:column;justify-content:center;box-sizing:border-box}
+  .seal{width:230px;height:230px}
+  .main{padding-top:56px;min-width:0}
+  nav.tabs{margin:0;padding:0;top:0}
+  nav.tabs button{font-size:17px}
+  .chips{flex-wrap:wrap;overflow:visible}
+  .list{gap:16px}
+  .four{grid-template-columns:1fr 1fr}
+  h2{text-align:left}.note{text-align:left}.key{justify-content:flex-start}
+  body{padding-top:0}
+}
+@media (min-width:1280px){ .wrap{grid-template-columns:440px minmax(0,1fr);gap:96px} }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <div class="seal rise">
+    <svg class="wreath" viewBox="0 0 300 300" aria-hidden="true">
+<defs><linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F0D58C"/><stop offset="1" stop-color="#9A7A34"/></linearGradient></defs>
+<g fill="url(#lg)"><path d="M128.1 274.1 L120.1 272.4 L112.1 270.2 L104.3 267.4 L96.8 264.2 L89.4 260.5 L82.3 256.3 L75.5 251.6 L69.0 246.5 L62.9 241.0 L57.1 235.1 L51.7 228.9 L46.8 222.3 L42.3 215.4 L38.2 208.2 L34.7 200.7 L31.6 193.1 L29.0 185.3 L27.0 177.3 L25.5 169.2 L24.5 161.0 L24.0 152.7 L24.1 144.5 L24.7 136.3 L25.9 128.1 L27.6 120.1 L29.8 112.1 L32.6 104.3 L35.8 96.8 L39.5 89.4 L43.7 82.3 L48.4 75.5 L53.5 69.0 L59.0 62.9 L64.9 57.1 L71.1 51.7 L77.7 46.8 L84.6 42.3 L91.8 38.2 L99.3 34.7 L106.9 31.6" fill="none" stroke="url(#lg)" stroke-width="1.5" stroke-linecap="round"/><ellipse cx="100.2" cy="273.3" rx="8.2" ry="3.3" transform="rotate(170.0 100.2 273.3)"/><ellipse cx="105.4" cy="260.3" rx="8.2" ry="3.3" transform="rotate(234.0 105.4 260.3)"/><ellipse cx="75.6" cy="260.3" rx="9.4" ry="3.8" transform="rotate(182.0 75.6 260.3)"/><ellipse cx="83.5" cy="248.7" rx="9.4" ry="3.8" transform="rotate(246.0 83.5 248.7)"/><ellipse cx="54.3" cy="242.4" rx="10.4" ry="4.2" transform="rotate(194.0 54.3 242.4)"/><ellipse cx="64.4" cy="232.7" rx="10.4" ry="4.2" transform="rotate(258.0 64.4 232.7)"/><ellipse cx="37.2" cy="220.5" rx="11.2" ry="4.5" transform="rotate(206.0 37.2 220.5)"/><ellipse cx="49.1" cy="213.1" rx="11.2" ry="4.5" transform="rotate(270.0 49.1 213.1)"/><ellipse cx="25.0" cy="195.5" rx="11.8" ry="4.7" transform="rotate(218.0 25.0 195.5)"/><ellipse cx="38.2" cy="190.7" rx="11.8" ry="4.7" transform="rotate(282.0 38.2 190.7)"/><ellipse cx="18.3" cy="168.5" rx="12.0" ry="4.8" transform="rotate(230.0 18.3 168.5)"/><ellipse cx="32.2" cy="166.6" rx="12.0" ry="4.8" transform="rotate(294.0 32.2 166.6)"/><ellipse cx="17.3" cy="140.7" rx="11.9" ry="4.8" transform="rotate(242.0 17.3 140.7)"/><ellipse cx="31.3" cy="141.7" rx="11.9" ry="4.8" transform="rotate(306.0 31.3 141.7)"/><ellipse cx="22.2" cy="113.3" rx="11.5" ry="4.6" transform="rotate(254.0 22.2 113.3)"/><ellipse cx="35.6" cy="117.2" rx="11.5" ry="4.6" transform="rotate(318.0 35.6 117.2)"/><ellipse cx="32.6" cy="87.6" rx="10.9" ry="4.3" transform="rotate(266.0 32.6 87.6)"/><ellipse cx="44.9" cy="94.1" rx="10.9" ry="4.3" transform="rotate(330.0 44.9 94.1)"/><ellipse cx="48.1" cy="64.5" rx="9.9" ry="4.0" transform="rotate(278.0 48.1 64.5)"/><ellipse cx="58.8" cy="73.5" rx="9.9" ry="4.0" transform="rotate(342.0 58.8 73.5)"/><ellipse cx="68.1" cy="45.2" rx="8.8" ry="3.5" transform="rotate(290.0 68.1 45.2)"/><ellipse cx="76.7" cy="56.2" rx="8.8" ry="3.5" transform="rotate(354.0 76.7 56.2)"/><ellipse cx="91.7" cy="30.5" rx="7.6" ry="3.1" transform="rotate(302.0 91.7 30.5)"/><ellipse cx="97.8" cy="43.0" rx="7.6" ry="3.1" transform="rotate(366.0 97.8 43.0)"/><path d="M171.9 274.1 L179.9 272.4 L187.9 270.2 L195.7 267.4 L203.2 264.2 L210.6 260.5 L217.7 256.3 L224.5 251.6 L231.0 246.5 L237.1 241.0 L242.9 235.1 L248.3 228.9 L253.2 222.3 L257.7 215.4 L261.8 208.2 L265.3 200.7 L268.4 193.1 L271.0 185.3 L273.0 177.3 L274.5 169.2 L275.5 161.0 L276.0 152.7 L275.9 144.5 L275.3 136.3 L274.1 128.1 L272.4 120.1 L270.2 112.1 L267.4 104.3 L264.2 96.8 L260.5 89.4 L256.3 82.3 L251.6 75.5 L246.5 69.0 L241.0 62.9 L235.1 57.1 L228.9 51.7 L222.3 46.8 L215.4 42.3 L208.2 38.2 L200.7 34.7 L193.1 31.6" fill="none" stroke="url(#lg)" stroke-width="1.5" stroke-linecap="round"/><ellipse cx="199.8" cy="273.3" rx="8.2" ry="3.3" transform="rotate(10.0 199.8 273.3)"/><ellipse cx="194.6" cy="260.3" rx="8.2" ry="3.3" transform="rotate(-54.0 194.6 260.3)"/><ellipse cx="224.4" cy="260.3" rx="9.4" ry="3.8" transform="rotate(-2.0 224.4 260.3)"/><ellipse cx="216.5" cy="248.7" rx="9.4" ry="3.8" transform="rotate(-66.0 216.5 248.7)"/><ellipse cx="245.7" cy="242.4" rx="10.4" ry="4.2" transform="rotate(-14.0 245.7 242.4)"/><ellipse cx="235.6" cy="232.7" rx="10.4" ry="4.2" transform="rotate(-78.0 235.6 232.7)"/><ellipse cx="262.8" cy="220.5" rx="11.2" ry="4.5" transform="rotate(-26.0 262.8 220.5)"/><ellipse cx="250.9" cy="213.1" rx="11.2" ry="4.5" transform="rotate(-90.0 250.9 213.1)"/><ellipse cx="275.0" cy="195.5" rx="11.8" ry="4.7" transform="rotate(-38.0 275.0 195.5)"/><ellipse cx="261.8" cy="190.7" rx="11.8" ry="4.7" transform="rotate(-102.0 261.8 190.7)"/><ellipse cx="281.7" cy="168.5" rx="12.0" ry="4.8" transform="rotate(-50.0 281.7 168.5)"/><ellipse cx="267.8" cy="166.6" rx="12.0" ry="4.8" transform="rotate(-114.0 267.8 166.6)"/><ellipse cx="282.7" cy="140.7" rx="11.9" ry="4.8" transform="rotate(-62.0 282.7 140.7)"/><ellipse cx="268.7" cy="141.7" rx="11.9" ry="4.8" transform="rotate(-126.0 268.7 141.7)"/><ellipse cx="277.8" cy="113.3" rx="11.5" ry="4.6" transform="rotate(-74.0 277.8 113.3)"/><ellipse cx="264.4" cy="117.2" rx="11.5" ry="4.6" transform="rotate(-138.0 264.4 117.2)"/><ellipse cx="267.4" cy="87.6" rx="10.9" ry="4.3" transform="rotate(-86.0 267.4 87.6)"/><ellipse cx="255.1" cy="94.1" rx="10.9" ry="4.3" transform="rotate(-150.0 255.1 94.1)"/><ellipse cx="251.9" cy="64.5" rx="9.9" ry="4.0" transform="rotate(-98.0 251.9 64.5)"/><ellipse cx="241.2" cy="73.5" rx="9.9" ry="4.0" transform="rotate(-162.0 241.2 73.5)"/><ellipse cx="231.9" cy="45.2" rx="8.8" ry="3.5" transform="rotate(-110.0 231.9 45.2)"/><ellipse cx="223.3" cy="56.2" rx="8.8" ry="3.5" transform="rotate(-174.0 223.3 56.2)"/><ellipse cx="208.3" cy="30.5" rx="7.6" ry="3.1" transform="rotate(-122.0 208.3 30.5)"/><ellipse cx="202.2" cy="43.0" rx="7.6" ry="3.1" transform="rotate(-186.0 202.2 43.0)"/></g>
+<path d="M139 281 q11 -9 22 0 M139 273 q11 9 22 0" fill="none" stroke="url(#lg)" stroke-width="1.5" stroke-linecap="round"/>
+</svg>
+    <div class="disc">
+    <svg viewBox="0 0 260 260" aria-label="Stuiter, teammascotte">
+      <defs>
+        <radialGradient id="ball" cx="34%" cy="28%" r="78%"><stop offset="0" stop-color="#3D434C"/><stop offset="52%" stop-color="#1B1E24"/><stop offset="100%" stop-color="#0A0C0F"/></radialGradient>
+        <clipPath id="ballClip"><circle cx="126" cy="142" r="66"/></clipPath>
+        <clipPath id="mouthClip"><path d="M104 161 Q126 191 148 161 Z"/></clipPath>
+        <clipPath id="headClip"><ellipse cx="0" cy="-34" rx="27" ry="35"/></clipPath>
+      </defs>
+      <path d="M16 216 Q34 134 72 108" fill="none" stroke="#D8B86A" stroke-width="6" stroke-linecap="round" stroke-dasharray="1 17"/>
+      <rect x="100" y="192" width="15" height="26" rx="7.5" fill="#1B1E24"/><rect x="141" y="192" width="15" height="26" rx="7.5" fill="#1B1E24"/>
+      <rect x="82" y="212" width="40" height="20" rx="9" fill="#FBF8F2" stroke="#16181C" stroke-width="2.5"/><rect x="134" y="212" width="40" height="20" rx="9" fill="#FBF8F2" stroke="#16181C" stroke-width="2.5"/>
+      <path d="M88 226 Q100 218 116 219" fill="none" stroke="#8E1024" stroke-width="3" stroke-linecap="round"/><path d="M140 226 Q152 218 168 219" fill="none" stroke="#8E1024" stroke-width="3" stroke-linecap="round"/>
+      <path d="M74 182 Q54 180 44 166" fill="none" stroke="#2A2E36" stroke-width="16" stroke-linecap="round"/><path d="M176 174 Q190 160 194 146" fill="none" stroke="#2A2E36" stroke-width="16" stroke-linecap="round"/>
+      <g transform="translate(214 96) rotate(20)">
+        <rect x="-6" y="-2" width="12" height="56" rx="6" fill="#8E1024"/><path d="M-5 34 h10 M-5 42 h10 M-5 26 h10" stroke="#5E0A18" stroke-width="2" stroke-linecap="round"/>
+        <path d="M-4 2 L-14 -8 M4 2 L14 -8" stroke="#2A2E36" stroke-width="7" stroke-linecap="round"/>
+        <g clip-path="url(#headClip)" stroke="#B4AC9E" stroke-width="1.6"><path d="M-24-70V4M-16-70V4M-8-70V4M0-70V4M8-70V4M16-70V4M24-70V4"/><path d="M-30-64H30M-30-56H30M-30-48H30M-30-40H30M-30-32H30M-30-24H30M-30-16H30M-30-8H30M-30 0H30"/></g>
+        <ellipse cx="0" cy="-34" rx="27" ry="35" fill="none" stroke="#2A2E36" stroke-width="9"/>
+      </g>
+      <circle cx="196" cy="146" r="13" fill="#2A2E36"/>
+      <circle cx="126" cy="142" r="66" fill="url(#ball)" stroke="#3A3F48" stroke-width="1"/>
+      <ellipse cx="98" cy="112" rx="26" ry="18" fill="#FFF" opacity=".10" transform="rotate(-28 98 112)"/>
+      <g clip-path="url(#ballClip)"><rect x="56" y="86" width="140" height="24" fill="#8E1024"/><rect x="56" y="86" width="140" height="5" fill="#FFF" opacity=".18"/></g>
+      <circle cx="112" cy="98" r="6.2" fill="#D8B86A"/><circle cx="140" cy="98" r="6.2" fill="#D8B86A"/>
+      <path d="M80 92 l-16 -6 l4 12 l-12 8 l17 2 z" fill="#8E1024"/>
+      <ellipse cx="104" cy="134" rx="17" ry="19" fill="#FBF8F2"/><ellipse cx="150" cy="134" rx="17" ry="19" fill="#FBF8F2"/>
+      <circle cx="108" cy="138" r="8.5" fill="#0A0C0F"/><circle cx="152" cy="138" r="8.5" fill="#0A0C0F"/>
+      <circle cx="104.5" cy="133" r="3.2" fill="#FBF8F2"/><circle cx="148.5" cy="133" r="3.2" fill="#FBF8F2"/>
+      <path d="M104 161 Q126 191 148 161 Z" fill="#FBF8F2"/>
+      <g clip-path="url(#mouthClip)"><ellipse cx="126" cy="180" rx="10" ry="7" fill="#8E1024"/></g>
+    </svg>
+    </div>
+  </div>
+  <span class="cap rise">Members only &#183; Heren tweede klasse</span>
+  <h1 class="disp rise"><span class="foil">TopSquash</span><small>Nijkerk &#183; Vier</small></h1>
+  <p class="motto disp rise">Dubbel geel en altijd terug.</p>
+  <p class="est rise">Est. 2026 &#183; Vrijdag 20:00</p>
+  <div class="orn rise"><i>&#10022;</i></div>
+
+  <div class="plate rise"><span class="c1"></span><span class="c2"></span>
+    <div class="big">
+      <span class="pos disp"><span class="foil">3</span><em class="foil">e</em></span>
+      <span class="lbl"><span class="cap">In de poule</span><span class="of">van 9 teams &#183; 69 punten</span></span>
+    </div>
+    <div class="stats">
+      <div><span class="k">Gespeeld</span><span class="v disp">7</span></div>
+      <div><span class="k">Balans</span><span class="v disp">4&#8211;3</span></div>
+      <div><span class="k">Games</span><span class="v disp">57&#8211;46</span></div>
+    </div>
+    <div class="form" id="formrow"></div>
+  </div>
+</header>
+
+<main class="main">
+<nav class="tabs" role="tablist">
+  <button role="tab" aria-selected="true"  data-view="next">Programma</button>
+  <button role="tab" aria-selected="false" data-view="done">Uitslagen</button>
+  <button role="tab" aria-selected="false" data-view="rank">Stand</button>
+</nav>
+
+<section id="v-next" class="view">
+  <div class="strip">
+    <p class="lead" id="lead">Tik op je naam voor je persoonlijke lidmaatschapskaart.</p>
+    <div class="chips" id="chips"></div>
+  </div>
+  <div id="memberCard" hidden></div>
+  <div id="alarm"></div>
+  <div class="list" id="listNext"></div>
+</section>
+
+<section id="v-done" class="view" hidden>
+  <div class="list" id="listDone" style="margin-top:20px"></div>
+  <ul class="pts"><li>Het getal is het aantal gewonnen <b>games</b>, niet het aantal gewonnen partijen.</li></ul>
+</section>
+
+<section id="v-rank" class="view" hidden>
+  <h2>Poulestand</h2>
+  <p class="note">Negen teams. Punten = gewonnen games plus 3 per gewonnen wedstrijd.</p>
+  <table>
+    <thead><tr><th class="pos-c">#</th><th>Team</th><th class="n">GS</th><th class="n">W&#8211;V</th><th class="n">Games</th><th class="n">PT</th></tr></thead>
+    <tbody id="poule"></tbody>
+  </table>
+
+  <h2>Winst en verlies per lid</h2>
+  <p class="note">Persoonlijke balans uit de gespeelde avonden.</p>
+  <table>
+    <thead><tr><th>Speler</th><th class="n">Gespeeld</th><th class="n">Winst</th><th class="n">Verlies</th></tr></thead>
+    <tbody id="wl"></tbody>
+  </table>
+
+  <h2>Speelbeurten over het seizoen</h2>
+  <p class="note">Vol goud is al gespeeld, licht goud is nog ingepland.</p>
+  <div class="tally" id="tally"></div>
+  <p class="key"><span><i style="background:#D8B86A"></i>Gespeeld</span><span><i style="background:rgba(216,184,106,.24)"></i>Nog gepland</span></p>
+
+  <h2>Ter kennisgeving</h2>
+  <ul class="pts">
+    <li><b>Tjakko komt dit seizoen niet meer in actie</b> wegens blessure. Het restant is opnieuw verdeeld; hij staat overal als vraagteken.</li>
+    <li><b>Joost (Nijkerk 5)</b> valt op 11 december in. Liza speelt die avond in plaats van Jan.</li>
+    <li>Op 20 november viel <b>Arjen</b> in. Hij won de eerste twee sets en moest bij 2&#8211;1 opgeven.</li>
+    <li>Tjeerd speelt alle avonden waarop hij zeker kan en staat op <b>5 uit 5</b>: nog ongeslagen.</li>
+    <li><b>Jan speelt het vaakst</b>: hij is in vorm &#233;n hij kan vrijwel elke avond.</li>
+    <li>Liza en Dide spelen elke avond dat ze zeker kunnen. Meer ruimte is er bij hen niet.</li>
+  </ul>
+</section>
+
+<footer>
+  <div class="orn"><i>&#10022;</i></div>
+  <p class="mono foil" style="margin-top:22px">TN&#8201;IV</p>
+  <span class="cap" style="display:block;color:var(--mute)">Topsquash Nijkerk &#183; Watergoorweg 46a</span>
+  Uitslagen en stand volgens <a href="https://sbn.toernooi.nl/league/E035D752-EA4C-446D-82CF-0016EFF20E6C/team/136">toernooi.nl</a>, bijgewerkt <span id="upd"></span>.<br>
+  Kun je een keer niet? Meld het op tijd, dan zoeken we een vervanger uit de lijst &#8216;achter de hand&#8217;.
+</footer>
+</main>
+</div>
+
+<script>
+const UPDATED = "24 november 2026";
+
+const P = {
+  Tjeerd:{full:"Tjeerd Breij",     ini:"TB", rating:1419, w:5, l:0},
+  Dide:  {full:"Dide Renes",       ini:"DR", rating:1171, w:2, l:1},
+  Tjakko:{full:"Tjakko Reinink",   ini:"TR", rating:858,  w:1, l:0, out:true},
+  Enzo:  {full:"Enzo Clein",       ini:"EC", rating:784,  w:2, l:3},
+  Jan:   {full:"Jan van Meerveld", ini:"JM", rating:682,  w:3, l:3},
+  Sieuwe:{full:"Sieuwe Westerweel",ini:"SW", rating:643,  w:2, l:2},
+  Liza:  {full:"Liza Renes",       ini:"LR", rating:590,  w:2, l:1},
+  Arjen: {full:"Arjen Sikkenga",   ini:"AS", rating:null, w:0, l:1, sub:true},
+  Joost: {full:"Joost",            ini:"JO", rating:null, w:0, l:0, guest:"Nijkerk 5"}
+};
+const ORDER = ["Tjeerd","Dide","Tjakko","Enzo","Jan","Sieuwe","Liza","Joost"];
+const MEMBERS = ORDER.filter(n => !P[n].guest && !P[n].sub);
+
+const M = [
+ {r:1, iso:"2026-09-11", d:"vr 11 sep", v:"thuis", o:"Squash Ede 5",                res:{w:1, us:10, them:6},
+  who:[["Tjeerd",1,"3\u20132"],["Enzo",0,"1\u20133"],["Jan",1,"3\u20130"],["Tjakko",1,"3\u20131"]]},
+ {r:2, iso:"2026-09-18", d:"vr 18 sep", v:"uit",   o:"Topsquash Nijkerk 5",         res:{w:0, us:7,  them:8},
+  who:[["Tjeerd",1,"3\u20130"],["Jan",0,"1\u20133"],["Enzo",1,"3\u20132"],["Sieuwe",0,"0\u20133"]]},
+ {r:3, iso:"2026-09-25", d:"vr 25 sep", v:"uit",   o:"Sportcity Woerden 2",         res:{w:1, us:12, them:4},
+  who:[["Tjeerd",1,"3\u20130"],["Dide",1,"3\u20132"],["Jan",1,"3\u20131"],["Sieuwe",1,"3\u20131"]]},
+ {r:4, iso:"2026-10-02", d:"vr 2 okt",  v:"uit",   o:"All Inn Squash 11",           res:{w:0, us:3,  them:10},
+  who:[["Tjeerd",1,"3\u20131"],["Jan",0,"0\u20133"],["Enzo",0,"0\u20133"],["Liza",0,"0\u20133"]]},
+ {r:5, iso:"2026-10-30", d:"vr 30 okt", v:"thuis", o:"Squash Racket Genootschap 3", res:{w:1, us:9,  them:5},
+  who:[["Dide",0,"0\u20133"],["Jan",1,"3\u20131"],["Enzo",1,"3\u20130"],["Liza",1,"3\u20131"]]},
+ {r:6, iso:"2026-11-06", d:"vr 6 nov",  v:"uit",   o:"Squash Utrecht 12",           res:{w:1, us:12, them:1},
+  who:[["Tjeerd",1,"3\u20130"],["Dide",1,"3\u20130"],["Sieuwe",1,"3\u20131"],["Liza",1,"3\u20130"]]},
+ {r:8, iso:"2026-11-20", d:"vr 20 nov", v:"thuis", o:"All Inn Squash 10",           res:{w:0, us:4,  them:12},
+  who:[["Arjen",0,"2\u20133 opg."],["Jan",0,"0\u20133"],["Enzo",0,"1\u20133"],["Sieuwe",0,"1\u20133"]]},
+ {r:9, iso:"2026-11-27", d:"vr 27 nov", v:"uit",   o:"Squash Racket Genootschap 2",
+  line:["Tjeerd","Enzo","Jan","Sieuwe"],   b:["Liza?","Dide?","Tjakko?"]},
+ {r:10,iso:"2026-12-11", d:"vr 11 dec", v:"uit",   o:"Squash Ede 5",
+  line:["Dide","Enzo","Liza","Joost"],     b:["Jan","Tjakko?"]},
+ {r:11,iso:"2026-12-18", d:"vr 18 dec", v:"thuis", o:"Topsquash Nijkerk 5",
+  line:["Dide","Enzo","Sieuwe","Liza"],    b:["Jan","Tjeerd?","Tjakko?"]},
+ {r:12,iso:"2027-01-08", d:"vr 8 jan",  v:"thuis", o:"Sportcity Woerden 2",
+  line:["Tjeerd","Dide","Jan","Liza"],     b:["Enzo","Sieuwe","Tjakko?"]},
+ {r:13,iso:"2027-01-15", d:"vr 15 jan", v:"thuis", o:"All Inn Squash 11",
+  line:["Tjeerd","Enzo","Jan","Sieuwe"],   b:["Dide?","Liza?","Tjakko?"]},
+ {r:14,iso:"2027-01-22", d:"vr 22 jan", v:"uit",   o:"Squash Racket Genootschap 3",
+  line:["Enzo","Jan","Sieuwe"],            b:["Liza?","Dide?","Tjakko?"]},
+ {r:15,iso:"2027-01-29", d:"vr 29 jan", v:"thuis", o:"Squash Utrecht 12",
+  line:["Tjeerd","Dide","Jan","Liza"],     b:["Enzo","Sieuwe"]},
+ {r:17,iso:"2027-03-12", d:"vr 12 mrt", v:"uit",   o:"All Inn Squash 10",
+  line:["Dide","Enzo","Sieuwe","Liza"],    b:["Jan","Tjakko?"]},
+ {r:18,iso:"2027-03-19", d:"vr 19 mrt", v:"thuis", o:"Squash Racket Genootschap 2",
+  line:["Dide","Jan","Sieuwe","Liza"],     b:["Enzo","Tjakko?"]}
+];
+
+const POULE = [
+ ["All Inn Squash 10",8,7,1,"83-37",104],
+ ["All Inn Squash 11",7,7,0,"74-21",95],
+ ["Topsquash Nijkerk 4",7,4,3,"57-46",69],
+ ["Topsquash Nijkerk 5",7,4,3,"49-53",61],
+ ["Squash Racket Genootschap 2",7,4,3,"47-57",59],
+ ["Squash Racket Genootschap 3",7,3,4,"46-61",55],
+ ["Squash Ede 5",7,2,5,"47-60",53],
+ ["Sportcity Woerden 2",7,1,6,"48-63",51],
+ ["Squash Utrecht 12",7,0,7,"21-74",21]
+];
+
+document.getElementById("upd").textContent = UPDATED;
+
+const today = new Date(); today.setHours(0,0,0,0);
+const isPast = m => !!m.res || new Date(m.iso) < today;
+const upcoming = M.filter(m => !isPast(m));
+const played   = M.filter(isPast);
+
+const fmtDate = iso => new Date(iso).toLocaleDateString("nl-NL",{day:"numeric",month:"long"});
+const countdown = iso => {
+  const days = Math.round((new Date(iso) - today) / 864e5);
+  return days === 0 ? "vanavond" : days === 1 ? "morgen" : `over ${days} dagen`;
+};
+const nameHtml = n => `${n}${P[n].guest ? `<small>${P[n].guest}</small>` : ""}`;
+const benchHtml = b => b.length
+  ? `<p class="bench">Achter de hand: ${b.map(x => x.endsWith("?")
+      ? `<span class="q">${x.slice(0,-1)} (?)</span>` : `<span>${x}</span>`).join(", ")}</p>`
+  : `<p class="bench">Geen reserve beschikbaar.</p>`;
+
+/* ---- verloop ---- */
+document.getElementById("formrow").innerHTML = played.map(m =>
+  m.res ? `<i class="${m.res.w?"w":""}">${m.res.w?"W":"V"}</i>` : `<i class="u">?</i>`).join("");
+
+/* ---- knelpunten ---- */
+const gaps = upcoming.filter(m => m.line.length < 4);
+document.getElementById("alarm").innerHTML = gaps.length ? `
+  <div class="att"><span class="cap">Attentie</span>
+    <h3>${gaps.length === 1 ? "Eén avond een speler tekort" : gaps.length + " avonden een speler tekort"}</h3>
+    <p>Op deze data kunnen maar drie spelers zeker:</p>
+    <ul>${gaps.map(m => `<li><b>${m.d}</b> &#8212; ${m.b.filter(x=>x.endsWith("?")&&!x.startsWith("Tjakko")).map(x=>x.slice(0,-1)).join(" of ")} moet erbij (&#8216;misschien&#8217;)</li>`).join("")}</ul>
+  </div>` : "";
+
+/* ---- programma ---- */
+document.getElementById("listNext").innerHTML = upcoming.length ? upcoming.map((m,i) => {
+  const short = m.line.length < 4;
+  const slots = m.line.map(n => `<div class="p ${P[n].guest?"guest":""}" data-n="${n}"><span class="av">${P[n].ini}</span><b>${nameHtml(n)}</b></div>`);
+  if (short) slots.push(`<div class="p open"><span class="av">?</span><b>4e speler nodig</b></div>`);
+  let flag = "";
+  if (short) flag = '<span class="flag alarm">1 speler tekort</span>';
+  else if (i === 0) flag = `<span class="flag">Eerstvolgende<span class="cd">${countdown(m.iso)}</span></span>`;
+  return `
+  <article class="match ${i===0?"next":""} ${short?"gap":""}" data-p="${m.line.join(",")}">
+    ${flag}
+    <div class="top"><span class="round">Ronde ${m.r}</span><span class="date">${m.d}</span><span class="venue ${m.v}">${m.v}</span></div>
+    <div class="opp">${m.o}</div>
+    <div class="rule"></div>
+    <div class="four">${slots.join("")}</div>
+    ${benchHtml(m.b)}
+  </article>`;
+}).join("") : `<p class="empty">Het seizoen zit erop. Alle wedstrijden staan onder Uitslagen.</p>`;
+
+/* ---- uitslagen ---- */
+document.getElementById("listDone").innerHTML = played.slice().reverse().map(m => `
+  <article class="match">
+    <div class="top"><span class="round">Ronde ${m.r}</span><span class="date">${m.d}</span><span class="venue ${m.v}">${m.v}</span></div>
+    <div class="opp">${m.o}</div>
+    <div class="rule"></div>
+    ${m.res
+      ? `<div class="score"><span class="badge ${m.res.w?"w":""}">${m.res.w?"W":"V"}</span>
+         <span class="nums">${m.res.us}&#8211;${m.res.them}<small>${m.res.w?"gewonnen":"verloren"}</small></span></div>
+         ${m.who ? `<div class="four who">${m.who.map(([n,w,sc]) => `<div class="p"><span class="av">${P[n].ini}</span><b>${n}<small class="${w?"w":"l"}">${sc}</small></b></div>`).join("")}</div>` : ""}`
+      : `<div class="score"><span class="badge u">?</span><span class="pending">Uitslag volgt</span></div>`}
+  </article>`).join("");
+
+/* ---- poule ---- */
+document.getElementById("poule").innerHTML = POULE.map((t,i) => `
+  <tr class="${t[0]==="Topsquash Nijkerk 4"?"me":""}">
+    <td class="pos-c">${i+1}</td><td>${t[0]}</td><td class="n">${t[1]}</td>
+    <td class="n">${t[2]}&#8211;${t[3]}</td><td class="n">${t[4]}</td><td class="n">${t[5]}</td></tr>`).join("");
+
+/* ---- winst/verlies ---- */
+document.getElementById("wl").innerHTML = ORDER.filter(n=>!P[n].guest).map(n => `
+  <tr class="${P[n].out||P[n].sub?"out":""}"><td>${P[n].full}${P[n].out?" (?)":P[n].sub?" (invaller)":""}</td>
+  <td class="n">${P[n].w+P[n].l}</td><td class="n">${P[n].w}</td><td class="n">${P[n].l}</td></tr>`).join("");
+
+/* ---- verdeling ---- */
+const plan = {}, done = {};
+ORDER.forEach(n => {
+  done[n] = P[n].w + P[n].l + played.filter(m => !m.res && m.line && m.line.includes(n)).length;
+  plan[n] = upcoming.filter(m => m.line.includes(n)).length;
+});
+const maxTot = Math.max(...MEMBERS.map(n => done[n] + plan[n]));
+document.getElementById("tally").innerHTML = MEMBERS.map(n => `
+  <div class="row">
+    <span class="nm">${n}${P[n].out?" (?)":""}<small>${P[n].out?"blessure":P[n].rating+" pnt"}</small></span>
+    <span class="bar"><i class="done" style="width:${done[n]/maxTot*100}%"></i><i class="plan" style="width:${plan[n]/maxTot*100}%"></i></span>
+    <span class="cnt"><b>${done[n]+plan[n]}</b> totaal<br>${done[n]} gespeeld${plan[n]?" + "+plan[n]:""}</span>
+  </div>`).join("");
+
+/* ---- chips + lidkaart ---- */
+let active = null;
+const counts = {};
+ORDER.forEach(n => counts[n] = upcoming.filter(m => m.line.includes(n)).length);
+document.getElementById("chips").innerHTML = ORDER.filter(n=>!P[n].sub).map(n =>
+  `<button class="chip ${P[n].out?"out":""} ${P[n].guest?"guest":""}" aria-pressed="false" data-n="${n}">${n} &#183; ${P[n].out?"?":counts[n]}</button>`).join("");
+
+const card = document.getElementById("memberCard");
+const lead = document.getElementById("lead");
+const memberNo = n => "04-" + String(ORDER.indexOf(n)+1).padStart(2,"0");
+function renderCard(n){
+  const p = P[n];
+  const nextM = upcoming.find(m => m.line.includes(n));
+  const wl = `${p.w}&#8211;${p.l}`;
+  card.innerHTML = `<div class="member"><div>
+    <div class="row1">
+      <div><div class="nm disp foil">${p.full}</div>
+        <div class="no">${p.guest ? "Gastspeler &#183; " + p.guest : p.out ? "Lid " + memberNo(n) + " &#183; geblesseerd" : "Lid " + memberNo(n) + " &#183; member since 2026"}</div></div>
+      <span class="chipx" aria-hidden="true"></span>
+    </div>
+    <div class="row2">
+      <div><span class="k">Rating</span><span class="v disp">${p.rating ?? "&#8212;"}</span></div>
+      <div><span class="k">Balans</span><span class="v disp">${wl}</span></div>
+      <div><span class="k">Te spelen</span><span class="v disp">${p.out ? "?" : counts[n]}</span></div>
+    </div>
+    <div class="row3">${nextM
+      ? `Eerstvolgende: <b>${nextM.d}</b> ${nextM.v} tegen ${nextM.o} &#183; ${countdown(nextM.iso)}`
+      : p.out ? "Beterschap. We zien je graag terug op de baan." : "Op dit moment niet ingepland."}</div>
+  </div></div>`;
+  card.hidden = false;
+  reveal();
+}
+document.getElementById("chips").addEventListener("click", e => {
+  const btn = e.target.closest(".chip"); if (!btn) return;
+  active = (active === btn.dataset.n) ? null : btn.dataset.n;
+  document.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", c.dataset.n === active));
+  document.querySelectorAll("#listNext .match").forEach(cardEl => {
+    const inIt = active && cardEl.dataset.p.split(",").includes(active);
+    cardEl.classList.toggle("dim", !!active && !inIt);
+    cardEl.classList.toggle("hit", !!inIt);
+  });
+  document.querySelectorAll("#listNext .p").forEach(p => p.classList.toggle("mark", p.dataset.n === active));
+  if (active) { renderCard(active); lead.textContent = "Jouw avonden lichten hieronder op."; }
+  else { card.hidden = true; lead.textContent = "Tik op je naam voor je persoonlijke lidmaatschapskaart."; }
+});
+
+/* ---- scroll reveal ---- */
+const io = ("IntersectionObserver" in window) ? new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+}), {rootMargin:"0px 0px -8% 0px", threshold:.08}) : null;
+function reveal(){ document.querySelectorAll(".match,.member,.att,table,.tally .row").forEach(el => {
+  if (el.classList.contains("rv")) return; el.classList.add("rv"); io ? io.observe(el) : el.classList.add("in"); }); }
+reveal();
+
+/* ---- tabs ---- */
+document.querySelector("nav.tabs").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  document.querySelectorAll("nav.tabs button").forEach(x => x.setAttribute("aria-selected", x === b));
+  ["next","done","rank"].forEach(v => { const el=document.getElementById("v-"+v); el.hidden = (v !== b.dataset.view); if(!el.hidden){ el.style.animation="none"; void el.offsetWidth; el.style.animation=""; } });
+  window.scrollTo({top:0});
+});
+</script>
+</body>
+</html>
