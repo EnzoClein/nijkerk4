@@ -319,12 +319,12 @@ footer .mono{font-family:"Cormorant Garamond",Georgia,serif;font-size:26px;font-
   <div class="plate rise"><span class="c1"></span><span class="c2"></span>
     <div class="big">
       <span class="pos disp"><span class="foil">3</span><em class="foil">e</em></span>
-      <span class="lbl"><span class="cap">In de poule</span><span class="of">van 9 teams &#183; 84 punten</span></span>
+      <span class="lbl"><span class="cap">In de poule</span><span class="of">van 9 teams &#183; 94 punten</span></span>
     </div>
     <div class="stats">
-      <div><span class="k">Gespeeld</span><span class="v disp">8</span></div>
-      <div><span class="k">Balans</span><span class="v disp">5&#8211;3</span></div>
-      <div><span class="k">Games</span><span class="v disp">69&#8211;49</span></div>
+      <div><span class="k">Gespeeld</span><span class="v disp">9</span></div>
+      <div><span class="k">Balans</span><span class="v disp">6&#8211;3</span></div>
+      <div><span class="k">Games</span><span class="v disp">76&#8211;56</span></div>
     </div>
     <div class="form" id="formrow"></div>
   </div>
@@ -375,10 +375,10 @@ footer .mono{font-family:"Cormorant Garamond",Georgia,serif;font-size:26px;font-
   <h2>Ter kennisgeving</h2>
   <ul class="pts">
     <li><b>Tjakko komt dit seizoen niet meer in actie</b> wegens blessure. Het restant is opnieuw verdeeld; hij staat overal als vraagteken.</li>
-    <li><b>Joost (Nijkerk 5)</b> valt op 11 december in. Liza speelt die avond in plaats van Jan.</li>
+    <li>Op 11 december in Ede speelden <b>Joost (Nijkerk 5)</b> en invaller <b>Arjen</b> in plaats van Dide en Liza. Het werd 7&#8211;7 in games; de winst kwam op rallypunten (134&#8211;114).</li>
     <li>Op 20 november viel <b>Arjen</b> in. Hij won de eerste twee sets en moest bij 2&#8211;1 opgeven.</li>
     <li>Tjeerd speelt alle avonden waarop hij zeker kan en staat op <b>6 uit 6</b>: nog altijd ongeslagen.</li>
-    <li><b>Jan speelt het vaakst</b>: hij is in vorm &#233;n hij kan vrijwel elke avond.</li>
+    <li><b>Jan en Enzo spelen het vaakst</b>: allebei al 7 avonden, omdat ze vrijwel elke avond kunnen.</li>
     <li>Liza en Dide spelen elke avond dat ze zeker kunnen. Meer ruimte is er bij hen niet.</li>
   </ul>
 </section>
@@ -394,18 +394,18 @@ footer .mono{font-family:"Cormorant Garamond",Georgia,serif;font-size:26px;font-
 </div>
 
 <script>
-const UPDATED = "28 november 2026";
+const UPDATED = "12 december 2026";
 
 const P = {
   Tjeerd:{full:"Tjeerd Breij",     ini:"TB", rating:1419, w:6, l:0},
   Dide:  {full:"Dide Renes",       ini:"DR", rating:1171, w:2, l:1},
   Tjakko:{full:"Tjakko Reinink",   ini:"TR", rating:858,  w:1, l:0, out:true},
-  Enzo:  {full:"Enzo Clein",       ini:"EC", rating:784,  w:3, l:3},
+  Enzo:  {full:"Enzo Clein",       ini:"EC", rating:784,  w:3, l:4},
   Jan:   {full:"Jan van Meerveld", ini:"JM", rating:682,  w:4, l:3},
-  Sieuwe:{full:"Sieuwe Westerweel",ini:"SW", rating:643,  w:3, l:2},
+  Sieuwe:{full:"Sieuwe Westerweel",ini:"SW", rating:643,  w:4, l:2},
   Liza:  {full:"Liza Renes",       ini:"LR", rating:590,  w:2, l:1},
-  Arjen: {full:"Arjen Sikkenga",   ini:"AS", rating:null, w:0, l:1, sub:true},
-  Joost: {full:"Joost",            ini:"JO", rating:null, w:0, l:0, guest:"Nijkerk 5"}
+  Arjen: {full:"Arjen Sikkenga",   ini:"AS", rating:null, w:0, l:2, sub:true},
+  Joost: {full:"Joost de Wit",     ini:"JW", rating:null, w:1, l:0, guest:"Nijkerk 5"}
 };
 const ORDER = ["Tjeerd","Dide","Tjakko","Enzo","Jan","Sieuwe","Liza","Joost"];
 const MEMBERS = ORDER.filter(n => !P[n].guest && !P[n].sub);
@@ -427,7 +427,8 @@ const M = [
   who:[["Arjen",0,"2\u20133 opg."],["Jan",0,"0\u20133"],["Enzo",0,"1\u20133"],["Sieuwe",0,"1\u20133"]]},
  {r:9, iso:"2026-11-27", d:"vr 27 nov", v:"uit",   o:"Squash Racket Genootschap 2",         res:{w:1, us:12, them:3},
   who:[["Tjeerd",1,"3\u20130"],["Enzo",1,"3\u20130"],["Jan",1,"3\u20132"],["Sieuwe",1,"3\u20131"]]},
- {r:10,iso:"2026-12-11", d:"vr 11 dec", v:"uit",   o:"Squash Ede 5",
+ {r:10,iso:"2026-12-11", d:"vr 11 dec", v:"uit",   o:"Squash Ede 5",                res:{w:1, us:7,  them:7},
+  who:[["Arjen",0,"0\u20133"],["Enzo",0,"1\u20133"],["Joost",1,"3\u20131"],["Sieuwe",1,"3\u20130"]],
   line:["Dide","Enzo","Liza","Joost"],     b:["Jan","Tjakko?"]},
  {r:11,iso:"2026-12-18", d:"vr 18 dec", v:"thuis", o:"Topsquash Nijkerk 5",
   line:["Dide","Enzo","Sieuwe","Liza"],    b:["Jan","Tjeerd?","Tjakko?"]},
@@ -446,15 +447,15 @@ const M = [
 ];
 
 const POULE = [
+ ["All Inn Squash 10",9,8,1,"94-42",118],
  ["All Inn Squash 11",8,8,0,"86-22",110],
- ["All Inn Squash 10",8,7,1,"83-37",104],
- ["Topsquash Nijkerk 4",8,5,3,"69-49",84],
- ["Topsquash Nijkerk 5",8,5,3,"58-59",73],
- ["Squash Racket Genootschap 2",8,4,4,"50-69",62],
- ["Squash Racket Genootschap 3",8,3,5,"52-70",61],
- ["Squash Ede 5",8,2,6,"51-72",57],
- ["Sportcity Woerden 2",8,1,7,"49-75",52],
- ["Squash Utrecht 12",8,1,7,"33-78",36]
+ ["Topsquash Nijkerk 4",9,6,3,"76-56",94],
+ ["Topsquash Nijkerk 5",9,5,4,"65-66",80],
+ ["Squash Racket Genootschap 3",9,3,6,"59-80",68],
+ ["Squash Racket Genootschap 2",9,4,5,"55-80",67],
+ ["Sportcity Woerden 2",9,2,7,"59-82",65],
+ ["Squash Ede 5",9,2,7,"58-79",64],
+ ["Squash Utrecht 12",9,2,7,"40-85",46]
 ];
 
 document.getElementById("upd").textContent = UPDATED;
